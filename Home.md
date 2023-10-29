@@ -15,7 +15,7 @@ The frontend is built with html and tailwindcss. The backend is built with the d
 ## Contributing
 
 
-If you're interested in developing a specialized version of Bruno, we encourage you to fork this repository and implement your changes there. However, if you have ideas or contributions that could broadly enhance Bruno's functionality, please read our [contribution guidelines](CONTRIBUTING.md) for more information on how you can contribute to this repository. We greatly appreciate your involvement and input!
+If you're interested in developing a specialized version of Bruno, we encourage you to fork this repository and implement your changes there. However, if you have ideas or contributions that could broadly enhance Bruno's functionality, please read our contribution guidelines (CONTRIBUTING.md) for more information on how you can contribute to this repository. We greatly appreciate your involvement and input!
 
 
 ## Release History
@@ -26,6 +26,6 @@ v1.0.0 - October 26th, 2023. First open-source stable version.
 
 GNU General Public License v3.0 or later
 
-Contributors are able to contribute to the original codebase or create a forked open-source version. We request that you include [Principles.md](Principles.md) in any derivation of the codebase.
+Contributors are able to contribute to the original codebase or create a forked open-source version. We request that you include Principles.md in any derivation of the codebase.
 
-See [COPYING](COPYING) to view the full text.
+See COPYING to view the full text.
