@@ -1,4 +1,4 @@
-# Instructions to Run (1/3)
+# Instructions to Run (1 of 3)
 
 ## Prepare Environment Variables
 
